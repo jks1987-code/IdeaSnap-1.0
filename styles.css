@@ -598,7 +598,7 @@ header {
   color: var(--text);
   resize: vertical;
   outline: none;
-  min-height: 80px;
+  min-height: 160px;
   transition: border-color var(--tr);
 }
 .edit-textarea:focus { border-color: var(--accent); }

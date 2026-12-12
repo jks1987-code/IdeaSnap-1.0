@@ -3,7 +3,7 @@
 // ===== Constants =====
 const STORAGE_KEY = 'ideasnap_ideas';
 const CATEGORIES  = ['Artistic', 'Improvement', 'Repair', 'Shopping', 'Writing']; // alphabetized
-const RECENT_MAX  = 5;
+const RECENT_MAX  = 20;
 const GEO_TIMEOUT = 6000;
 
 // ===== DOM References =====
